@@ -1,0 +1,8 @@
+{
+  "appId": "com.micursos.app",
+  "appName": "Cursos",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -1,0 +1,15 @@
+COMPILAR APK DE ANDROID
+
+Este proyecto usa Vite + React + Capacitor 6. El workflow ya incluido en
+.github/workflows/apk.yml genera un APK de depuración (app-debug.apk).
+
+Para obtenerlo:
+1. Sube el contenido de esta carpeta a un repositorio de GitHub.
+2. Abre la pestaña Actions y habilita GitHub Actions si te lo solicita.
+3. Ejecuta el workflow "Crear APK" con Run workflow (o haz push a main/master).
+4. Cuando termine correctamente, abre la ejecución y descarga el artefacto
+   "app-apk". Dentro está app-debug.apk.
+5. Pasa app-debug.apk a tu Android y ábrelo para instalarlo. Si Android lo pide,
+   autoriza temporalmente la instalación desde esa fuente.
+
+Nota: es un APK debug, no una versión firmada para publicar en Play Store.
